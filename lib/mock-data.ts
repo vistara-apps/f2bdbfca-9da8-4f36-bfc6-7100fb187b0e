@@ -98,7 +98,7 @@ export const mockEvents: Event[] = [
     maxPlayers: 8,
     currentPlayers: 8,
     registrationFee: 500,
-    skillLevel: 'professional',
+    skillLevel: 'advanced',
     status: 'completed',
   },
 ];
