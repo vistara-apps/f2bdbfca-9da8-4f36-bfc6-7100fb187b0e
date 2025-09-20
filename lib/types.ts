@@ -93,6 +93,7 @@ export interface CourtAvailabilityGridProps {
   courts: Court[];
   variant?: 'daily' | 'weekly';
   selectedDate?: Date;
+  onBookCourt?: (court: Court) => void;
 }
 
 export interface CreatePostInputProps {
@@ -104,4 +105,20 @@ export interface SocialFeedProps {
   posts: Post[];
   onLike?: (postId: string) => void;
   onShare?: (postId: string) => void;
+}
+
+// Sponsor Types
+export interface Sponsor {
+  sponsorId: string;
+  name: string;
+  logoUrl?: string;
+  description: string;
+  sponsorshipTypes: string[];
+  contactInfo: string;
+  website?: string;
+}
+
+export interface SponsorshipCardProps {
+  sponsor: Sponsor;
+  onContact: (sponsorId: string) => void;
 }
