@@ -3,14 +3,51 @@
 @tailwind utilities;
 
 @layer base {
-  * {
-    @apply border-gray-600;
+  :root {
+    /* Design System Color Tokens */
+    --primary: hsl(210 70% 53%);
+    --primary-50: hsl(210 70% 97%);
+    --primary-100: hsl(210 70% 92%);
+    --primary-200: hsl(210 70% 82%);
+    --primary-300: hsl(210 70% 72%);
+    --primary-400: hsl(210 70% 62%);
+    --primary-500: hsl(210 70% 53%);
+    --primary-600: hsl(210 70% 43%);
+    --primary-700: hsl(210 70% 33%);
+    --primary-800: hsl(210 70% 23%);
+    --primary-900: hsl(210 70% 13%);
+    --primary-950: hsl(210 70% 7%);
+
+    --accent: hsl(325 70% 53%);
+    --accent-50: hsl(325 70% 97%);
+    --accent-100: hsl(325 70% 92%);
+    --accent-200: hsl(325 70% 82%);
+    --accent-300: hsl(325 70% 72%);
+    --accent-400: hsl(325 70% 62%);
+    --accent-500: hsl(325 70% 53%);
+    --accent-600: hsl(325 70% 43%);
+    --accent-700: hsl(325 70% 33%);
+    --accent-800: hsl(325 70% 23%);
+    --accent-900: hsl(325 70% 13%);
+    --accent-950: hsl(325 70% 7%);
+
+    --bg: hsl(210 21% 15%);
+    --surface: hsl(210 21% 19%);
+    --text-primary: hsl(210 10% 95%);
+    --text-secondary: hsl(210 10% 75%);
+
+    /* Border radius tokens */
+    --radius: 8px;
   }
-  
+
+  * {
+    @apply border-border;
+  }
+
   body {
     @apply bg-bg text-text-primary antialiased;
   }
-  
+
   html {
     @apply scroll-smooth;
   }

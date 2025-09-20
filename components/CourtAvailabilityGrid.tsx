@@ -1,10 +1,12 @@
 import { CourtAvailabilityGridProps } from '../lib/types';
-import { Clock, DollarSign } from 'lucide-react';
+import { Clock, DollarSign, Calendar } from 'lucide-react';
+import { PrimaryButton } from './PrimaryButton';
 
-export function CourtAvailabilityGrid({ 
-  courts, 
-  variant = 'daily', 
-  selectedDate = new Date() 
+export function CourtAvailabilityGrid({
+  courts,
+  variant = 'daily',
+  selectedDate = new Date(),
+  onBookCourt
 }: CourtAvailabilityGridProps) {
   const timeSlots = [
     '08:00', '09:00', '10:00', '11:00', '12:00', '13:00',
@@ -65,6 +67,15 @@ export function CourtAvailabilityGrid({
                   )}
                 </div>
               </div>
+              {court.availabilityStatus === 'available' && onBookCourt && (
+                <PrimaryButton
+                  onClick={() => onBookCourt(court)}
+                  className="text-xs"
+                >
+                  <Calendar className="w-3 h-3 mr-1" />
+                  Book
+                </PrimaryButton>
+              )}
             </div>
 
             {variant === 'daily' && (

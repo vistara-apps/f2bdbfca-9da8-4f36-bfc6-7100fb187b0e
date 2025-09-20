@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Home, Search, Calendar, Users, User } from 'lucide-react';
+import { Home, Search, Calendar, Users, User, Heart } from 'lucide-react';
 import { cn } from '../lib/utils';
 
 interface BottomNavigationProps {
@@ -15,6 +15,7 @@ export function BottomNavigation({ activeTab, onTabChange }: BottomNavigationPro
     { id: 'discover', label: 'Discover', icon: Search },
     { id: 'events', label: 'Events', icon: Calendar },
     { id: 'community', label: 'Community', icon: Users },
+    { id: 'sponsors', label: 'Sponsors', icon: Heart },
     { id: 'profile', label: 'Profile', icon: User },
   ];
 

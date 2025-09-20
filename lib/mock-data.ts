@@ -169,3 +169,44 @@ export const mockBookings: Booking[] = [
     totalCost: 600,
   },
 ];
+
+// Mock Sponsors
+export interface Sponsor {
+  sponsorId: string;
+  name: string;
+  logoUrl?: string;
+  description: string;
+  sponsorshipTypes: string[];
+  contactInfo: string;
+  website?: string;
+}
+
+export const mockSponsors: Sponsor[] = [
+  {
+    sponsorId: '1',
+    name: 'Prague Sports Equipment',
+    logoUrl: 'https://via.placeholder.com/80x80/4F46E5/FFFFFF?text=PSE',
+    description: 'Leading provider of professional nohejbal equipment and gear in the Czech Republic.',
+    sponsorshipTypes: ['Equipment', 'Event Sponsorship', 'Club Support'],
+    contactInfo: 'info@praguesports.cz',
+    website: 'https://praguesports.cz',
+  },
+  {
+    sponsorId: '2',
+    name: 'Czech Nohejbal Federation',
+    logoUrl: 'https://via.placeholder.com/80x80/EC4899/FFFFFF?text=CNF',
+    description: 'Official governing body for nohejbal in the Czech Republic, promoting the sport nationwide.',
+    sponsorshipTypes: ['Tournament Sponsorship', 'Club Development', 'Youth Programs'],
+    contactInfo: 'sponsorship@nohejbal.cz',
+    website: 'https://nohejbal.cz',
+  },
+  {
+    sponsorId: '3',
+    name: 'Active Lifestyle Brands',
+    logoUrl: 'https://via.placeholder.com/80x80/10B981/FFFFFF?text=ALB',
+    description: 'Premium sportswear and activewear brand supporting local sports communities.',
+    sponsorshipTypes: ['Team Kits', 'Event Promotion', 'Community Events'],
+    contactInfo: 'partners@activelifestyle.cz',
+    website: 'https://activelifestyle.cz',
+  },
+];
